@@ -34,9 +34,7 @@ AI-powered footfall analytics with real-time facial recognition and attendance t
 
 | Model | File | Size | Purpose |
 |---|---|---|---|
-| YOLO26s-seg | `yolo26s-seg.pt` | 23 MB | Person detection + segmentation (default) |
-| YOLO11m-seg | `yolo11m-seg.pt` | 44 MB | Higher accuracy alternative (optional) |
-| YOLO11n | `yolo11n.pt` | 5.4 MB | Lightweight alternative |
+| YOLO26s-seg | `yolo26s-seg.pt` | 23 MB | Person detection + segmentation |
 | InsightFace buffalo_l | Auto-downloaded | 280 MB | Face detection + recognition (5 sub-models) |
 
 The InsightFace `buffalo_l` model pack includes:
