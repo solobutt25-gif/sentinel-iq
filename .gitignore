@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+models/*.pt
+faces/*/
+face_db.pkl
+logs/
+.env
